@@ -1,0 +1,34 @@
+# Secrets & API Keys
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Local Vector Stores & Temporary Files
+chroma_db/
+*.sqlite3
+*.faiss
+*.pkl
+temp/
+tmp/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
